@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.pkl
+ptbxl_raw/
+ptbxl_processed/
+results/figures/
+results/tables/
+results/pretrained_global.pt
+run_log.txt
+.DS_Store
+.idea/
+.vscode/
+*.ipynb
+.ipynb_checkpoints/
